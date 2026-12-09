@@ -7,7 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&family=Zen+Maru+Gothic:wght@700;900&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./lego-base.css">
   <link rel="stylesheet" href="style.css?v=crypto_cyber_2.0">
+  <link rel="stylesheet" href="./lego-suite.css">
 </head>
 <body>
 
@@ -23,7 +25,11 @@
       <div class="title-card">
         <div class="title-top-row">
           <div class="title-badge">高校情報I・第5章「暗号化・デジタル署名・CIA」体験ラボ</div>
-          <button id="btn-title-bgm" class="btn-bgm-pill" type="button" onclick="toggleBgm()">🔇 BGM: OFF</button>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+            <button id="btn-suite-mock" class="btn-bgm-pill" type="button">📋 共通テスト演習</button>
+            <button id="btn-suite-hub" class="btn-bgm-pill" type="button">🔥 特訓＆推し</button>
+            <button id="btn-title-bgm" class="btn-bgm-pill" type="button" onclick="toggleBgm()">🔇 BGM: OFF</button>
+          </div>
         </div>
 
         <h1 class="main-title">
@@ -121,6 +127,8 @@
           <div class="stat-chip">🏆 <strong id="score-val">100</strong></div>
           <div class="stat-chip stat-miss">💥 MISS: <strong id="miss-val">0</strong></div>
           <button type="button" class="btn-mini" onclick="openReviewModal()">📖 図解</button>
+          <button type="button" class="btn-mini" data-suite-open="mock">📋 共通テスト演習</button>
+          <button type="button" class="btn-mini" data-suite-open="hub">🔥 特訓＆推し</button>
           <button type="button" id="btn-game-bgm" class="btn-mini" onclick="toggleBgm()">🔇 BGM: OFF</button>
           <button type="button" class="btn-mini" onclick="backToTitle()">🏠 タイトル</button>
         </div>
@@ -469,6 +477,10 @@
   <!-- フッター（厳守ルール：BGM: 魔王魂 のみ） -->
   <footer class="app-footer">BGM: 魔王魂</footer>
 
+  <script src="./lego-audio.js"></script>
+  <script src="./lego-ui.js"></script>
   <script src="main.js"></script>
+  <script src="./lego-suite.js"></script>
+  <script src="./suite_exam.js"></script>
 </body>
 </html>
